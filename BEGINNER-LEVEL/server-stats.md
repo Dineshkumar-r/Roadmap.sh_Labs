@@ -1,5 +1,5 @@
 # Server stats script
-'''
+```
 #!/bin/bash
 #Total CPU usage
 echo "CPU USAGE!"
@@ -24,4 +24,4 @@ ps aux --sort=-%cpu | head -n 5
 echo "top 5 process by memory!"
 
 ps aux --sort=-%mem | head -n 5
-'''
+```
